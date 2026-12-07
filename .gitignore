@@ -8,6 +8,8 @@
 !README.md
 !TIMELINE.md
 !package.json
+!.github/
+!.github/dependabot.yml
 
 # Registre npm privé : un .npmrc porte un jeton, jamais un dépôt.
 .npmrc
