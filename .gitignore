@@ -13,3 +13,6 @@
 
 # Registre npm privé : un .npmrc porte un jeton, jamais un dépôt.
 .npmrc
+
+# Local session handoff note, never tracked
+HANDOFF.md
